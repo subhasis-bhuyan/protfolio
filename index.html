@@ -3,217 +3,611 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Subhasis Bhuynya | Student Profile</title>
+
+  <title>Subhasis Bhuynya | BCA Student Profile</title>
+
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap"
+    rel="stylesheet"
+  />
 </head>
+
 <body>
 
-  <!-- GREETING BANNER -->
+  <!-- ================= GREETING BANNER ================= -->
   <div id="greeting-banner" class="greeting-banner hidden">
     <span id="greeting-text"></span>
-    <button onclick="document.getElementById('greeting-banner').classList.add('hidden')">✕</button>
+
+    <button
+      onclick="document.getElementById('greeting-banner').classList.add('hidden')">
+      ✕
+    </button>
   </div>
 
-  <!-- DARK MODE TOGGLE -->
-  <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">
+
+  <!-- ================= DARK MODE BUTTON ================= -->
+  <button
+    class="theme-btn"
+    id="themeBtn"
+    onclick="toggleTheme()">
+
     <span id="themeIcon">🌙</span>
+
   </button>
 
-  <!-- ===== HEADER ===== -->
+
+  <!-- ================= HEADER ================= -->
   <header class="header">
+
     <div class="header-inner">
+
       <div class="header-text">
-        <p class="label">STUDENT PROFILE</p>
-        <h1 class="name">Subhasis<br><span>Bhuynya</span></h1>
-        <p class="tagline">CSE Student · Creator · Curious Mind</p>
-        <button class="greet-btn" onclick="showGreeting()">Say Hello 👋</button>
+
+        <p class="label">BCA STUDENT PROFILE</p>
+
+        <h1 class="name">
+          Subhasis<br>
+          <span>Bhuynya</span>
+        </h1>
+
+        <p class="tagline">
+          BCA Student · Creator · Curious Mind
+        </p>
+
+        <button
+          class="greet-btn"
+          onclick="showGreeting()">
+
+          Say Hello 👋
+
+        </button>
+
       </div>
 
-      <!-- PHOTO SECTION -->
+
+      <!-- ================= PHOTO ================= -->
       <div class="photo-wrap">
-        <!--
-          =====================================================
-          👇 REPLACE THIS WITH YOUR PHOTO:
-          Change src="your-photo.jpg" to your actual image file.
-          Make sure the image is in the same folder as index.html.
-          =====================================================
-        -->
+
         <img
           src="subham.jpeg"
           alt="Photo of Subhasis Bhuynya"
           class="profile-photo"
           onerror="this.src='https://placehold.co/280x280/1a1a2e/e0e0e0?text=Your+Photo+Here'"
         />
+
         <div class="photo-ring"></div>
+
       </div>
+
     </div>
+
   </header>
+
+
+
+  <!-- ================= MAIN CONTENT ================= -->
 
   <main class="main-content">
 
-    <!-- ===== ABOUT ME ===== -->
+
+    <!-- ================= ABOUT ME ================= -->
+
     <section class="card about-card" id="about">
-      <div class="section-label">01 / ABOUT</div>
-      <h2>About Me</h2>
+
+      <div class="section-label">
+        01 / ABOUT
+      </div>
+
+      <h2>
+        About Me
+      </h2>
+
       <p>
-        Hi! I'm <strong>Subhasis Bhuynya</strong>, a passionate Computer Science Engineering student based in India.
-        I'm in Class <strong>12th / B.Tech (CSE)</strong> and I love building things on the web. 
-        My hobbies include <em>coding, photography, listening to music, and exploring new technologies</em>.
-        I believe in learning by doing — every project teaches me something new.
+
+        Hi! I'm
+        <strong>Subhasis Bhuynya</strong>,
+        a passionate BCA student based in India.
+
+        I'm currently pursuing a
+        <strong>Bachelor of Computer Applications (BCA)</strong>
+        and I love building things on the web.
+
+        My hobbies include
+        <em>
+          coding, photography, listening to music,
+          and exploring new technologies
+        </em>.
+
+        I believe in learning by doing —
+        every project teaches me something new.
+
       </p>
+
     </section>
+
+
+
+    <!-- ================= SUBJECTS + GOALS ================= -->
 
     <div class="two-col">
 
-      <!-- ===== SUBJECTS ===== -->
+
+      <!-- ================= SUBJECTS ================= -->
+
       <section class="card" id="subjects">
-        <div class="section-label">02 / SUBJECTS</div>
-        <h2>My Subjects</h2>
+
+        <div class="section-label">
+          02 / SUBJECTS
+        </div>
+
+        <h2>
+          My Subjects
+        </h2>
+
         <ul class="styled-list subjects-list">
-          <li>Mathematics</li>
-          <li>Physics</li>
-          <li>Chemistry</li>
-          <li>Computer Science</li>
-          <li>English</li>
-          <li>Data Structures</li>
+
+          <li>
+            Programming Fundamentals
+          </li>
+
+          <li>
+            Data Structures
+          </li>
+
+          <li>
+            Database Management
+          </li>
+
+          <li>
+            Web Development
+          </li>
+
+          <li>
+            Computer Applications
+          </li>
+
+          <li>
+            Programming & Problem Solving
+          </li>
+
         </ul>
+
       </section>
 
-      <!-- ===== GOALS ===== -->
+
+
+      <!-- ================= GOALS ================= -->
+
       <section class="card" id="goals">
-        <div class="section-label">03 / GOALS</div>
-        <h2>My Goals</h2>
+
+        <div class="section-label">
+          03 / GOALS
+        </div>
+
+        <h2>
+          My Goals
+        </h2>
+
         <ol class="styled-list goals-list">
-          <li>Master full-stack web development</li>
-          <li>Contribute to open-source projects</li>
-          <li>Build a SaaS product by 2026</li>
-          <li>Crack a top tech company placement</li>
+
+          <li>
+            Master full-stack web development
+          </li>
+
+          <li>
+            Contribute to open-source projects
+          </li>
+
+          <li>
+            Build useful web applications and projects
+          </li>
+
+          <li>
+            Crack a top tech company placement
+          </li>
+
         </ol>
+
       </section>
 
     </div>
 
-    <!-- ===== MARKS TABLE ===== -->
+
+
+    <!-- ================= ACADEMICS ================= -->
+
     <section class="card" id="marks">
-      <div class="section-label">04 / ACADEMICS</div>
-      <h2>Marks & Performance</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Marks Obtained</th>
-              <th>Out Of</th>
-              <th>Grade</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Mathematics</td>
-              <td>95</td>
-              <td>100</td>
-              <td class="grade a">A+</td>
-            </tr>
-            <tr>
-              <td>Physics</td>
-              <td>85</td>
-              <td>100</td>
-              <td class="grade b">A</td>
-            </tr>
-            <tr>
-              <td>Computer Science</td>
-              <td>98</td>
-              <td>100</td>
-              <td class="grade a">A+</td>
-            </tr>
-            <tr>
-              <td>Chemistry</td>
-              <td>78</td>
-              <td>100</td>
-              <td class="grade b">B+</td>
-            </tr>
-            <tr>
-              <td>English</td>
-              <td>88</td>
-              <td>100</td>
-              <td class="grade a">A</td>
-            </tr>
-          </tbody>
-          <tfoot>
-            <tr>
-              <td><strong>Average</strong></td>
-              <td id="avgMarks"><strong>—</strong></td>
-              <td>100</td>
-              <td>—</td>
-            </tr>
-          </tfoot>
-        </table>
+
+      <div class="section-label">
+        04 / ACADEMICS
       </div>
+
+      <h2>
+        Marks & Performance
+      </h2>
+
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+
+            <tr>
+
+              <th>
+                Subject
+              </th>
+
+              <th>
+                Marks Obtained
+              </th>
+
+              <th>
+                Out Of
+              </th>
+
+              <th>
+                Grade
+              </th>
+
+            </tr>
+
+          </thead>
+
+
+          <tbody>
+
+            <tr>
+
+              <td>
+                Programming Fundamentals
+              </td>
+
+              <td>
+                95
+              </td>
+
+              <td>
+                100
+              </td>
+
+              <td class="grade a">
+                A+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>
+                Data Structures
+              </td>
+
+              <td>
+                85
+              </td>
+
+              <td>
+                100
+              </td>
+
+              <td class="grade b">
+                A
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>
+                Database Management
+              </td>
+
+              <td>
+                98
+              </td>
+
+              <td>
+                100
+              </td>
+
+              <td class="grade a">
+                A+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>
+                Web Development
+              </td>
+
+              <td>
+                78
+              </td>
+
+              <td>
+                100
+              </td>
+
+              <td class="grade b">
+                B+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>
+                Computer Applications
+              </td>
+
+              <td>
+                88
+              </td>
+
+              <td>
+                100
+              </td>
+
+              <td class="grade a">
+                A
+              </td>
+
+            </tr>
+
+          </tbody>
+
+
+          <tfoot>
+
+            <tr>
+
+              <td>
+                <strong>
+                  Average
+                </strong>
+              </td>
+
+              <td id="avgMarks">
+                <strong>
+                  —
+                </strong>
+              </td>
+
+              <td>
+                100
+              </td>
+
+              <td>
+                —
+              </td>
+
+            </tr>
+
+          </tfoot>
+
+        </table>
+
+      </div>
+
     </section>
+
+
+
+    <!-- ================= EXPLORE + ADD SUBJECT ================= -->
 
     <div class="two-col">
 
-      <!-- ===== FAVORITE WEBSITE ===== -->
+
+      <!-- ================= FAVORITE WEBSITE ================= -->
+
       <section class="card" id="fav-site">
-        <div class="section-label">05 / EXPLORE</div>
-        <h2>Favorite Website</h2>
-        <p>My go-to resource for learning web development, documentation, and tutorials.</p>
+
+        <div class="section-label">
+          05 / EXPLORE
+        </div>
+
+        <h2>
+          Favorite Website
+        </h2>
+
+        <p>
+          My go-to resource for learning web development,
+          documentation, and tutorials.
+        </p>
+
         <a
-          href="https://subhasisbhuyan.online/"
+          href="https://developer.mozilla.org/"
           target="_blank"
           rel="noopener noreferrer"
-          class="fav-link"
-        >
+          class="fav-link">
+
           🌐 MDN Web Docs
-          <span class="arrow">↗</span>
+
+          <span class="arrow">
+            ↗
+          </span>
+
         </a>
+
       </section>
 
-      <!-- ===== DYNAMIC SUBJECTS ===== -->
+
+
+      <!-- ================= DYNAMIC SUBJECTS ================= -->
+
       <section class="card" id="dynamic-subjects">
-        <div class="section-label">06 / MANAGE</div>
-        <h2>Add Subjects</h2>
-        <div class="add-subject-wrap">
-          <input type="text" id="subjectInput" placeholder="Enter a subject..." maxlength="40" />
-          <button onclick="addSubject()">Add</button>
+
+        <div class="section-label">
+          06 / MANAGE
         </div>
-        <ul id="dynamic-list" class="styled-list dynamic-list"></ul>
+
+        <h2>
+          Add Subjects
+        </h2>
+
+
+        <div class="add-subject-wrap">
+
+          <input
+            type="text"
+            id="subjectInput"
+            placeholder="Enter a subject..."
+            maxlength="40"
+          />
+
+          <button onclick="addSubject()">
+            Add
+          </button>
+
+        </div>
+
+
+        <ul
+          id="dynamic-list"
+          class="styled-list dynamic-list">
+        </ul>
+
       </section>
 
     </div>
 
-    <!-- ===== CONTACT FORM ===== -->
-    <section class="card contact-card" id="contact">
-      <div class="section-label">07 / CONTACT</div>
-      <h2>Get In Touch</h2>
-      <form id="contactForm" novalidate>
+
+
+    <!-- ================= CONTACT FORM ================= -->
+
+    <section
+      class="card contact-card"
+      id="contact">
+
+      <div class="section-label">
+        07 / CONTACT
+      </div>
+
+      <h2>
+        Get In Touch
+      </h2>
+
+
+      <form
+        id="contactForm"
+        novalidate>
+
+
+        <!-- NAME -->
+
         <div class="form-group">
-          <label for="nameInput">Your Name</label>
-          <input type="text" id="nameInput" placeholder="John Doe" />
-          <span class="error" id="nameError"></span>
+
+          <label for="nameInput">
+            Your Name
+          </label>
+
+          <input
+            type="text"
+            id="nameInput"
+            placeholder="John Doe"
+          />
+
+          <span
+            class="error"
+            id="nameError">
+          </span>
+
         </div>
+
+
+
+        <!-- CLASS -->
+
         <div class="form-group">
-          <label for="classInput">Your Class</label>
-          <input type="text" id="classInput" placeholder="e.g. 12th / B.Tech 2nd Year" />
-          <span class="error" id="classError"></span>
+
+          <label for="classInput">
+            Your Class
+          </label>
+
+          <input
+            type="text"
+            id="classInput"
+            placeholder="e.g. BCA 1st Year"
+          />
+
+          <span
+            class="error"
+            id="classError">
+          </span>
+
         </div>
+
+
+
+        <!-- MESSAGE -->
+
         <div class="form-group">
-          <label for="messageInput">Message</label>
-          <textarea id="messageInput" placeholder="Write your message here..." rows="4"></textarea>
-          <span class="error" id="messageError"></span>
+
+          <label for="messageInput">
+            Message
+          </label>
+
+          <textarea
+            id="messageInput"
+            placeholder="Write your message here..."
+            rows="4">
+          </textarea>
+
+          <span
+            class="error"
+            id="messageError">
+          </span>
+
         </div>
-        <button type="button" class="submit-btn" onclick="validateForm()">Send Message 🚀</button>
+
+
+
+        <!-- SUBMIT -->
+
+        <button
+          type="button"
+          class="submit-btn"
+          onclick="validateForm()">
+
+          Send Message 🚀
+
+        </button>
+
       </form>
+
     </section>
 
   </main>
 
-  <!-- FOOTER -->
+
+
+  <!-- ================= FOOTER ================= -->
+
   <footer class="footer">
-    <p>© 2025 <strong>Subhasis Bhuynya</strong> — Crafted with curiosity & code.</p>
+
+    <p>
+      @ 2026
+      <strong>Subhasis Bhuynya</strong>
+      — Crafted with curiosity & code.
+    </p>
+
   </footer>
 
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+
   <script src="script.js"></script>
+
 </body>
 </html>
